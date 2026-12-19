@@ -1,4 +1,4 @@
-# 🚀 Clario Career Platform !
+# 🚀 Clario Career Platform
 
 <div align="center">
   <h3>Your AI-Powered Career Compass 🧭</h3>
@@ -39,7 +39,8 @@ Connect directly with industry experts. Our integrated **Video Call** feature (p
 - **Framework:** Next.js 16 (on Turbopack)
 - **Styling:** Tailwind CSS v4, Framer Motion, Styled Components
 - **UI Components:** Radix UI, Lucide React, Hetero UI
-- **3D Graphics:** react flow
+- **3D Graphics:** Three.js (React Three Fiber), Spline
+- **Roadmap Diagrams:** React Flow
 
 **AI & Intelligence**
 - **LLMs:** Google Gemini (via Google GenAI & LangChain)
@@ -59,7 +60,7 @@ Connect directly with industry experts. Our integrated **Video Call** feature (p
 Follow these instructions to set up the project locally.
 
 ### Prerequisites
-- Node.js (v18+ recommended)
+- Node.js 20.9+ (required by Next.js 16)
 - pnpm (or npm/yarn)
 
 ### Installation
